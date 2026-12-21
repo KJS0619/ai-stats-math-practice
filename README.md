@@ -50,8 +50,9 @@
 | 18 | 문제 정의와 탐색적 분석 | [Colab](https://colab.research.google.com/github/KJS0619/ai-stats-math-practice/blob/main/worksheets/L18_worksheet.ipynb) | [`bike_daily.csv`](data/ch07/bike_daily.csv) |
 | 19 | 통계 검정과 예측 모델링 | [Colab](https://colab.research.google.com/github/KJS0619/ai-stats-math-practice/blob/main/worksheets/L19_worksheet.ipynb) | [`bike_daily.csv`](data/ch07/bike_daily.csv) |
 | 20 | 포트폴리오 정리와 발표 | [Colab](https://colab.research.google.com/github/KJS0619/ai-stats-math-practice/blob/main/worksheets/L20_worksheet.ipynb) | 코드 안에서 생성 |
+| 부록 A | 수학 기초 다지기(수식 기호·Σ·지수와 로그) | [Colab](https://colab.research.google.com/github/KJS0619/ai-stats-math-practice/blob/main/worksheets/appendix_A_worksheet.ipynb) | 코드 안에서 생성 |
 
-7강·14강·20강은 데이터를 코드 안에서 만들거나 직접 입력합니다.
+7강·14강·20강과 부록 A는 데이터를 코드 안에서 만들거나 직접 입력합니다. 부록 A 학습지는 수업 시간에 따로 배정하지 않은 혼자 학습용으로, 고교 수학이 낯설다면 12강 전에 1~2단계, 14강 전에 3~4단계를 해 보십시오.
 
 ## 데이터 출처와 이용 안내
 
